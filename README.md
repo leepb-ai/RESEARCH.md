@@ -3,7 +3,7 @@ This repository contains research made concerning HealthComm
 
 
 
-Comparative Case Study: PULS-E-HF (MIT 2026) vs. HealthComm
+1. Comparative Case Study: PULS-E-HF (MIT 2026) vs. HealthComm
 
 The Discovery: Analysis of the MIT paper "PULS-E-HF: Deep Learning for Heart Failure Prognosis" reveals a significant architectural overlap with the HealthComm prototype, particularly in the mission to serve low-resource clinical environments.
 
